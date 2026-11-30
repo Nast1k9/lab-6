@@ -1,5 +1,7 @@
 #include <stdio.h>
 
-void main(){
-    printf("B1e World!");
+int main() {
+    printf("Лабораторная работа №1\n");
+
+    return 0;
 }
