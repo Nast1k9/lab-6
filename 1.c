@@ -1,5 +1,7 @@
 #include <stdio.h>
 
-void main(){
-    printf("Hello World!");
+int main() {
+    printf("Исходный код\n");
+
+    return 0;
 }
